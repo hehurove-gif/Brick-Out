@@ -51,6 +51,8 @@ button:hover, .upload-btn:hover { border-color: #b7c1ba; transform: translateY(-
 .status { margin: 0 0 2px auto; color: var(--muted); font-size: 12px; text-align: right; }
 .game-panel { overflow: hidden; border: 1px solid #e1e3dc; border-radius: 10px; background: #fbfcfa; box-shadow: 0 8px 30px rgb(26 39 28 / 5%); }
 canvas { display: block; width: 100%; height: auto; touch-action: none; }
+.credit { margin: 0; }
+.credit a { color: inherit; font-weight: 700; }
 .game-footer { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: 12px 24px; padding: 8px 2px; color: var(--muted); font-size: 11px; }
 .controls-hint { margin: 0; }
 .mode-link { color: var(--accent); font-weight: 600; text-decoration: none; }
