@@ -1,9 +1,13 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "brick-out",
+  // También se publica en hetor.dev/tools/brick-out/ (la ruta tiene prioridad sobre el Worker "hetor").
+  "main": "./worker.js",
+  "routes": [{ "pattern": "hetor.dev/tools/brick-out*", "zone_name": "hetor.dev" }],
+  "workers_dev": true,
   "compatibility_date": "2026-06-01",
   // Sitio estático: solo se publican los archivos de public/ (sin Worker ni build).
-  "assets": {
+  "assets": { "binding": "ASSETS", "run_worker_first": true,
     "directory": "./public"
   }
 }
